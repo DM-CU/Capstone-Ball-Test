@@ -1,0 +1,46 @@
+# Tracker Configuration
+
+tracker:
+  # Minimum detection confidence for tracking
+  track_thresh: 0.5
+  
+  # High confidence detection threshold
+  high_thresh: 0.6
+  
+  # IoU threshold for matching detections to tracks
+  match_thresh: 0.8
+  
+  # Video frame rate
+  frame_rate: 30
+  
+  # Number of frames to keep lost tracks before removal
+  track_buffer: 30
+
+detector:
+  # YOLOv8 model path
+  model_path: "yolov8n.onnx"
+  
+  # Detection confidence threshold
+  conf_threshold: 0.4
+  
+  # NMS IoU threshold
+  nms_threshold: 0.5
+  
+  # Input image size
+  input_size: 640
+  
+  # Basketball class ID in COCO dataset
+  basketball_class_id: 32
+
+video:
+  # Output video codec
+  output_codec: "mp4v"
+  
+  # Display window during processing
+  display_window: true
+  
+  # Save output video
+  save_output: true
+  
+  # Output video path
+  output_path: "basketball_tracked.mp4"
